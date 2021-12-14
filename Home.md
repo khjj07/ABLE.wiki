@@ -3,7 +3,7 @@ ABLE
 
 ## Introduction
 
-![System overview](img/systemOverview.PNG)
+![System overview](./img/systemOverview.PNG)
 
 
 ‘ABLE’ is an AR-based block coding program that allows children to easily experience block coding and improve their computing thinking skills.
