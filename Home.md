@@ -3,7 +3,7 @@ ABLE
 
 ## Introduction
 > 
-![System overview](ABLE/systemOverview.PNG)
+![System overview](/ABLE/systemOverview.PNG)
 ‘ABLE’ is an AR-based block coding program that allows children to easily experience block coding and improve their computing thinking skills.
 
 This project is 2021 Gachon University Dept of Software Graduation Project of class #3 Team #6 고형종-배용호-조민정.
