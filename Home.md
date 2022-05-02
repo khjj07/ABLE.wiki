@@ -34,23 +34,17 @@ The user first manipulates the blocks in the real world and then checks the exec
 ## Main API
 <img src="https://user-images.githubusercontent.com/58305490/166176822-3019a068-5d54-4f46-88ea-248285598028.png"  width="270" height="100">  
 
-[Unity Documentation][link]  
-
-[link]: https://docs.unity3d.com/Manual/index.html  
+[Unity Documentation](https://docs.unity3d.com/Manual/index.html)  
 
 
 <img src="https://user-images.githubusercontent.com/58305490/166176823-21b292e0-41e6-4ea9-a948-24b0b2e1d5c2.png"  width="260" height="80">  
 
-[ARCore Documentation][link]  
-
-[link]: https://developers.google.com/ar/reference  
+[ARCore Documentation](https://developers.google.com/ar/reference)  
 
 
 <img src="https://user-images.githubusercontent.com/58305490/166176825-0f813f97-41d7-4459-abf5-5d4bb43da191.png"  width="220" height="140">  
 
-[UniRx Documentation][link]  
-
-[link]: https://github.com/neuecc/UniRx  
+[UniRx Documentation](https://github.com/neuecc/UniRx)  
 
 
 ## Keyfeature
@@ -61,9 +55,7 @@ The user first manipulates the blocks in the real world and then checks the exec
 ## Presentation
 >
 
-[Youtube][link]
-
-[link]: https://www.youtube.com/watch?v=Bk5aOE0RvOU
+[Youtube](https://www.youtube.com/watch?v=Bk5aOE0RvOU)
 
 ## Team Members
 * 201733846 조민정 - chomj31@gachon.ac.kr
