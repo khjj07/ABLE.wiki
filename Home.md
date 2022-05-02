@@ -6,7 +6,7 @@ ABLE
 
 ‘ABLE’ is an AR-based block coding program that allows children to easily experience block coding and improve their computing thinking skills.
 
-This project is 2021~2022 Gachon University Dept of Software Graduation Project of class #3 Team #6 고형종-조민정.
+This project is 2021~2022 Gachon University Dept of Software Graduation Project of Class #3 Team #6 고형종-조민정.
 
 ## Motivation
 >
@@ -23,14 +23,30 @@ This project is 2021~2022 Gachon University Dept of Software Graduation Project 
 ## Structure
 <img src="https://user-images.githubusercontent.com/58305490/166176138-caa9b713-740e-4dbf-83f9-f2383f770e7a.png"  width="700" height="370">
 
-BlockManager and Player: manage block images added through ARTracked ImageManager of XR Foundation, compile coding blocks, run the program.
-
-MazeManager: create a maze through the graph algorithm, manage the endPoint settings.
-
-GameState: simplify the UI function.
+* BlockManager and Player: manage block images added through ARTracked ImageManager of XR Foundation, compile coding blocks, run the program.
+* MazeManager: create a maze through the graph algorithm, manage the endPoint settings.
+* GameState: simplify the UI function.
 
 ## Main API
+<img src="https://user-images.githubusercontent.com/58305490/166176822-3019a068-5d54-4f46-88ea-248285598028.png"  width="270" height="100">  
 
+[Unity Documentation][link]  
+
+[link]: https://docs.unity3d.com/Manual/index.html  
+
+
+<img src="https://user-images.githubusercontent.com/58305490/166176823-21b292e0-41e6-4ea9-a948-24b0b2e1d5c2.png"  width="260" height="80">  
+
+[ARCore Documentation][link]  
+
+[link]: https://developers.google.com/ar/reference  
+
+
+<img src="https://user-images.githubusercontent.com/58305490/166176825-0f813f97-41d7-4459-abf5-5d4bb43da191.png"  width="220" height="140">  
+
+[UniRx Documentation][link]  
+
+[link]: https://github.com/neuecc/UniRx  
 
 
 ## Keyfeature
