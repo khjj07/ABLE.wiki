@@ -21,7 +21,13 @@ This project is 2021~2022 Gachon University Dept of Software Graduation Project 
 <img src="https://user-images.githubusercontent.com/58305490/166175487-559ad7b0-01a2-461a-9090-b43dd47d7e8e.png"  width="700" height="370">
 
 ## Structure
+<img src="https://user-images.githubusercontent.com/58305490/166176138-caa9b713-740e-4dbf-83f9-f2383f770e7a.png"  width="700" height="370">
 
+BlockManager and Player: manage block images added through ARTracked ImageManager of XR Foundation, compile coding blocks, run the program.
+
+MazeManager: create a maze through the graph algorithm, manage the endPoint settings.
+
+GameState: simplify the UI function.
 
 ## Main API
 
