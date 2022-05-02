@@ -20,6 +20,8 @@ This project is 2021~2022 Gachon University Dept of Software Graduation Project 
 ## Concept
 <img src="https://user-images.githubusercontent.com/58305490/166175487-559ad7b0-01a2-461a-9090-b43dd47d7e8e.png"  width="700" height="370">
 
+The user first manipulates the blocks in the real world and then checks the execution of block commands and character animation in the virtual space.
+
 ## Structure
 <img src="https://user-images.githubusercontent.com/58305490/166176138-caa9b713-740e-4dbf-83f9-f2383f770e7a.png"  width="700" height="370">
 
@@ -50,6 +52,8 @@ This project is 2021~2022 Gachon University Dept of Software Graduation Project 
 
 
 ## Keyfeature
+
+<img src="https://user-images.githubusercontent.com/58305490/166178190-dace191e-c63b-42fe-9572-90fbeb56ed63.png"  width="700" height="370"> 
 
 
 ## Presentation
