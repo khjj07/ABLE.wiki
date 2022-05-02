@@ -3,12 +3,13 @@ ABLE
 
 ## Introduction
 
-![System](img/systemOverview.PNG)
+<img src="https://user-images.githubusercontent.com/58305490/166175487-559ad7b0-01a2-461a-9090-b43dd47d7e8e.png"  width="700" height="370">
+
 
 
 ‘ABLE’ is an AR-based block coding program that allows children to easily experience block coding and improve their computing thinking skills.
 
-This project is 2021 Gachon University Dept of Software Graduation Project of class #3 Team #6 고형종-배용호-조민정.
+This project is 2021~2022 Gachon University Dept of Software Graduation Project of class #3 Team #6 고형종-조민정.
 
 ## Motivation
 >
@@ -29,4 +30,3 @@ This project is 2021 Gachon University Dept of Software Graduation Project of cl
 ## Team Members
 * 201733846 조민정 - chomj31@gachon.ac.kr
 * 201935005 고형종 - khjj07@gmail.com
-* 201635817 배용호 - yh3149@gachon.ac.kr
