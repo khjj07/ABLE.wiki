@@ -10,6 +10,9 @@ This project is 2021~2022 Gachon University Dept of Software Graduation Project 
 
 Programming language/API: C# and ARCore. Development environments: Visual Studio and Unity.
 
+## Demo
+
+
 ## Motivation
 >
 * Coding education has been designated for mandatory in many countries.
@@ -58,5 +61,5 @@ The user first manipulates the blocks in the real world and then checks the exec
 [Youtube](https://www.youtube.com/watch?v=Bk5aOE0RvOU)
 
 ## Team Members
-* 201733846 조민정 - chomj31@gachon.ac.kr
-* 201935005 고형종 - khjj07@gmail.com
+* Minjung Cho - chomj31@gachon.ac.kr
+* Hyeongjong Go - khjj07@gmail.com
