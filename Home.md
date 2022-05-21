@@ -59,7 +59,7 @@ The user first manipulates the blocks in the real world and then checks the exec
 ## Presentation
 >
 
-[Youtube - Presentation video [가천대학교 졸업작품2 AR 블록코딩]](https://www.youtube.com/watch?v=Bk5aOE0RvOU)
+[Youtube - Presentation video [가천대학교 졸업작품-AR 블록코딩]](https://www.youtube.com/watch?v=Bk5aOE0RvOU)
 
 ## Team Members
 * Minjung Cho - chomj31@gachon.ac.kr
